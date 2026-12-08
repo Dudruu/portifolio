@@ -69,7 +69,9 @@ export default function Home() {
         id="projetos"
         className="min-h-screen bg-foreground text-background py-16 px-6"
       >
-        <ScrollReveal className="container mx-auto"></ScrollReveal>
+        <ScrollReveal className="container mx-auto">
+          <p>dsajdlasdksa</p>
+        </ScrollReveal>
       </section>
       <Footer />
     </>
